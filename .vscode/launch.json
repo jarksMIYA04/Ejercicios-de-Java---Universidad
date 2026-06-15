@@ -1,0 +1,57 @@
+{
+  // Use IntelliSense para saber los atributos posibles.
+  // Mantenga el puntero para ver las descripciones de los existentes atributos.
+  // Para más información, visite: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "RegistroPacientes",
+      "request": "launch",
+      "mainClass": "RegistroPacientes",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "CalificacionesVector",
+      "request": "launch",
+      "mainClass": "CalificacionesVector",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "MenuFigurasGeometricas",
+      "request": "launch",
+      "mainClass": "MenuFigurasGeometricas",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "MenuComida",
+      "request": "launch",
+      "mainClass": "MenuComida",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "ValorMaxMin",
+      "request": "launch",
+      "mainClass": "ValorMaxMin",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "MenuDiaSemana",
+      "request": "launch",
+      "mainClass": "MenuDiaSemana",
+      "projectName": "Java_676d28c5"
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
